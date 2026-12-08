@@ -3,7 +3,7 @@
 - **Affiliation:** Undergraduate Student in Computer Science and Technology, Henan Institute of Science and Technology (HIST)
 - **Research Interests:** Large Language Models, Code Generation, Reinforcement Learning (RLVR)
 - **Awards:** Provincial First Prize & National Second Prize (Final) in Lanqiao Cup (蓝桥杯); Gold Prize (Preliminary) & National Bronze Prize (Final) in Matiji Cup (码蹄杯)
-- **Contact:** teenvision.xie@gmail.com
+- **Contact:** 2132142437@qq.com
 
 ---
 
@@ -28,4 +28,4 @@ code-repair tasks.
 #### 链接 / Links
 
 - GitHub: [@teenvision](https://github.com/teenvision)
-- Contact: teenvision.xie@gmail.com
+- Contact: 2132142437@qq.com
