@@ -2,7 +2,7 @@
 
 - **Affiliation:** Undergraduate Student in Computer Science and Technology, Henan Institute of Science and Technology (HIST)
 - **Research Interests:** Large Language Models, Code Generation, Reinforcement Learning (RLVR)
-- **Awards:** National Second Prize (Final) in Lanqiao Cup (蓝桥杯); Gold Prize (Preliminary) & National Bronze Prize (Final) in Matiji Cup (码蹄杯)
+- **Awards:** Provincial First Prize & National Second Prize (Final) in Lanqiao Cup (蓝桥杯); Gold Prize (Preliminary) & National Bronze Prize (Final) in Matiji Cup (码蹄杯)
 - **Contact:** teenvision.xie@gmail.com
 
 ---
@@ -22,7 +22,7 @@ code-repair tasks.
 
 #### 获奖 / Awards
 
-- 蓝桥杯（Lanqiao Cup）—— 全国总决赛二等奖
+- 蓝桥杯（Lanqiao Cup）—— 省赛一等奖、全国总决赛二等奖
 - 码蹄杯（Matiji Cup）—— 初赛金奖、全国总决赛铜奖
 
 #### 链接 / Links
